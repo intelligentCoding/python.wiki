@@ -1,3 +1,4 @@
+```python
 #In python you can not print numbers and strings together so
 #age = 24
 #if we print:
@@ -37,3 +38,5 @@ for i in range(1,12):
 #Lets do the same with replace field sytax
 for i in range(1,12):
     print("No. {0:2} squared is {1:4} and Cubed is {2:4}".format(i, i**2, i**3))
+
+```
