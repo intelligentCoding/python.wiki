@@ -103,3 +103,28 @@ for i in range(1,13):
         print("%2d times %2d = %4d" %(i,j,i*j))
     print("====================")
 ```
+# Continue/Break
+```python
+#Let's check the use of break.
+list = ["milk", "past", "Butter","rice", "bread"]
+not_allowed = ''
+for item in list:
+    if item == 'Butter':
+        #What break does it breaks the foor loop and stops it all together.
+        not_allowed = item
+        continue
+if not_allowed:
+    print("Bro told you not to get butter.")
+
+# If you don't have spam in the list you will get a nasty error. we need to avoid it. '
+# so in that case we can just the if statment like this:
+# if not_allowed == 'Butter'
+
+for item in list:
+    if item == 'Butter':
+        #What break does it breaks the foor loop and stops it all together.
+        not_allowed = item
+        continue
+if not_allowed == 'Butter':
+    print("Bro told you not to get butter.")
+```
