@@ -68,3 +68,24 @@ if letter in country:
 else:
     print("Nope you didn't guess a character in the magic word")
 ```
+# For loop
+```python
+for i in range(1, 10):
+    print("I is now {}".format(i))
+    #Note this will only print till 9.
+
+number = "1,2,3,4,5,6,7,8,9"
+for i in range(0, len(number)):
+    print(number[i],end='')
+
+#We take numbers with "," and want to see only the numbers
+#we can use the for loop with if conditino.
+
+number3 = "1,2,3,4,5"
+for i in range(0, len(number)):
+    if number[i] in '12345':
+        #In print() function it automatically adds \n in it and send the character to the next line
+        # we can get rid of it by doing as below
+        print(number[i], end='')
+# By doing so it will only print numbers without coma
+```
