@@ -37,3 +37,34 @@ elif guess > 5:
 else:
     print("You got it first time")
 ```
+
+Advanced If/Elif/Else
+```python
+age = int(input("How old are you? "))
+# if (age >= 16 and age <=65):
+#another way to this condition
+if (age <16) or (age > 65):
+    print("Enjoy your free time")
+else:
+    print("Have a good day at work")
+
+
+
+#use of not
+age = int(input("How old are you? "))
+if not(age<18):
+    print("You are old enough to drink, please comeon in")
+else:
+    print("Please come back in {0} years Please".format(18 - age))
+    
+#use of in
+
+country = "Canada"
+letter = input("Guess a character in the magic word : ")
+
+if letter in country:
+    #we can also use "not in" 
+    print("You have got it")
+else:
+    print("Nope you didn't guess a character in the magic word")
+```
