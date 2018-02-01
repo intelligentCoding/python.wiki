@@ -89,3 +89,17 @@ for i in range(0, len(number)):
         print(number[i], end='')
 # By doing so it will only print numbers without coma
 ```
+# Extended For loop
+```python
+for i in range(0,100,5):
+    #What ,5 does it actually tells python to only take numbers after 4 indexes.
+    print("I is {} ".format(i))
+    #It will print every other 5th number starting from 0, not inluding the 100.
+
+#Double for loop
+
+for i in range(1,13):
+    for j in range(1,13):
+        print("%2d times %2d = %4d" %(i,j,i*j))
+    print("====================")
+```
