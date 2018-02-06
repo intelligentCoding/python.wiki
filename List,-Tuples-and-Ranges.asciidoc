@@ -48,4 +48,21 @@ message , name, date = welcome
 print(message)
 print(name)
 print(date)
+
+
+welcome = ["Welcome to my Life", "Kashif Mahmood", 1985]
+print(welcome)
+print(welcome[0])
+print(welcome[1])
+print(welcome[2])
+message , name, date = welcome
+print(message)
+print(name)
+print(date)
+#  We can append to a TUple
+welcome.append("2018")
+# print(message)
+print(welcome)
+
+message , name, date , currentdate= welcome
 ```
