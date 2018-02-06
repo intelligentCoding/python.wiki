@@ -1,0 +1,33 @@
+```python
+# Dictionaries are key value pairs
+
+countries = {"Pakistan" : "Poplation is 180 Million",
+             "India": "Population is 1 Billion",
+             "Canada": "Population is 33 Million"}
+
+print(countries) #This will print the same all the key values in the dictionary Coutnry
+
+# We can use indexes in the dictionaries but we can call it by it's value
+print(countries["Pakistan"])
+
+# we add into a existing dictionary
+
+countries["Chine"] = "Population is 1.4 Billions"
+print(countries["Chine"])
+
+# We can also delete an dictionary key value
+
+del countries["India"]
+
+print(countries)
+
+#You can use while loops to and get user input to which country info should be shown
+while True:
+    countryAsked  = input("Please enter the name of the country you wish to inquire about or enter quite to exit: ")
+    if countryAsked == "quit":
+        break
+    countryA = countries.get(countryAsked)
+    print(countryA)
+
+
+```
