@@ -128,3 +128,25 @@ for item in list:
 if not_allowed == 'Butter':
     print("Bro told you not to get butter.")
 ```
+# While Loop
+```python
+# Python provides two ways to loop through a list. For loop and while Loop
+# We already know about the for loop, the while loop continues until a condition ends.
+
+i = 0
+while i < 10:
+    print("I is now {}".format(i))
+    i+=1
+
+
+# Another way to do this
+directions_togo = ["east"]
+
+chosen_exit = ""
+
+while chosen_exit not in directions_togo:
+    chosen_exit = input("Please guess the direction you should go?")
+    if chosen_exit == "quit":
+        break
+else:print("Now you know where to go!")
+```
