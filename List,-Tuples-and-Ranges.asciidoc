@@ -29,4 +29,11 @@ print((evenNumbers))
 range(0, 10)
 print(evenNumbers.index(4))
 # this will print the index where number 4 is located. which is 2
+
+#Comparing ranges
+# You can compare two ranges
+print(range(0,5,2) == range(0,6,2))
+# This will print true as the result of each range is same
+print(range(0,4,2) == range(0,6,2))
+# This will be false
 ```
