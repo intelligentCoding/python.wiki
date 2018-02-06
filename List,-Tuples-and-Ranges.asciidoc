@@ -37,3 +37,15 @@ print(range(0,5,2) == range(0,6,2))
 print(range(0,4,2) == range(0,6,2))
 # This will be false
 ```
+# Tuples
+```python
+welcome = "Welcome to my Life", "Kashif Mahmood", 1985
+print(welcome)
+print(welcome[0])
+print(welcome[1])
+print(welcome[2])
+message , name, date = welcome
+print(message)
+print(name)
+print(date)
+```
