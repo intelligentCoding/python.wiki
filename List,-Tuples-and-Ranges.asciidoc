@@ -1,6 +1,6 @@
 # Understanding Ranges
 
-
+```python
 myList = list(range(10))
 print(myList)
 # What range does here is it adds 10 numbers in the list starting from 0 to 9.
@@ -29,4 +29,4 @@ print((evenNumbers))
 range(0, 10)
 print(evenNumbers.index(4))
 # this will print the index where number 4 is located. which is 2
-
+```
