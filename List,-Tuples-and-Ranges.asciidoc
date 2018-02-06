@@ -3,15 +3,12 @@
 myList = list(range(10))
 print(myList)
 # What range does here is it adds 10 numbers in the list starting from 0 to 9.
-
-
 even = list(range(0,10,2))
 # What it does here is that it adds every second number starting from 0 to 10, 10 is not included.
 print(even)
 # What it does here is that it adds every second number starting from 1 to 10, 10 is not included.
 odd = list(range(1,10,2))
 print(odd)
-
 odd1 = list(range(1,10000,2))
 # It gives the 900th odd number in the list
 print(odd1[900])
