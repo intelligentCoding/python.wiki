@@ -56,3 +56,22 @@ for f in sorted(countries.keys()):
 
 ```
 # .join()
+```python
+myList = ["a","b","c","d"]
+letters = "abcdefghijklmnopqrstuvwxyz"
+newString = ''
+# we can joing the chars in myList to new string using join()
+
+newString = ", ".join(myList)
+
+
+
+print(newString)
+
+newstring2 = ''
+# we can do the same for letters
+
+newString2 = ", ".join(letters)
+
+print(newString2)
+```
