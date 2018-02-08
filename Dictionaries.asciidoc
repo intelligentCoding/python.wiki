@@ -31,7 +31,7 @@ while True:
 
 
 ```
-# Sorting Dictionaries
+Sorting Dictionaries
 We can not sort dictionaries but they can be sorted by turning into lists
 ```python
 countries = {"Pakistan" : "Poplation is 180 Million",
