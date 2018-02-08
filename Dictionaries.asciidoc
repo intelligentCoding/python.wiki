@@ -75,3 +75,28 @@ newString2 = ", ".join(letters)
 
 print(newString2)
 ```
+# copy and update
+```python
+countriesIVisited = {
+    "Pakistan": "I was born there, beautiful country",
+    "Jamaica": "I volunteered there, delicious food",
+    "Germany": "Worked and lived there for 2 years",
+}
+
+countriesIWantToVist = {
+    "Iceland": "Beautiful nature, those thermal baths are amazing"
+
+}
+
+# we can combine the two dictionaries
+# countriesIVisited.update(countriesIWantToVist)
+#
+# print(countriesIWantToVist)
+# print(countriesIVisited)
+
+# we can also copy the both dictionaries into a new dictionary
+countries = countriesIVisited.copy()
+countries .update(countriesIWantToVist)
+print("=" * 20)
+print(countries)
+```
