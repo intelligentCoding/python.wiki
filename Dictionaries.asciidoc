@@ -31,3 +31,26 @@ while True:
 
 
 ```
+# Sorting Dictionaries
+We can not sort dictionaries but they can be sorted by turning into lists
+```python
+countries = {"Pakistan" : "Poplation is 180 Million",
+             "India": "Population is 1 Billion",
+             "Canada": "Population is 33 Million"}
+ordered_countries = list(countries.keys()) #1
+# This only converts the keys of dictionary into lists
+
+ordered_countries.sort() #2
+# number #1 and nubmer #2 can be done in one line
+# ordered_countries = sorted(list(countries.keys()))
+for f in ordered_countries:
+    print(f + " - " + countries[f])
+
+print(" - " * 40)
+
+# another thing we can do
+
+for f in sorted(countries.keys()):
+    print(f + " - " + countries[f])
+
+```
