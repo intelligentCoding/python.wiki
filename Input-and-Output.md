@@ -34,3 +34,24 @@ print(lines[0])
 print("_" *40)
 print(lines[1])
 ```
+## Output
+```python
+cities = ["Lahore", "Karachi", "Rabwah", "Islamabad"]
+# benefit of using "with" is that after writing into a file we wont have to close it.
+# 'w' in the open function parameters tells the compiler that we are writing into the file
+with open("cities.txt", 'w') as city_file:
+    for city in cities:
+        print(city, file=city_file)
+
+# Now let's read the data from the same file.
+citis = []
+with open("cities.txt", 'r') as city_file:
+    for city in city_file:
+        # by adding '\n' we get rid of the new line.
+        citis.append(city.strip('\n'))
+print(citis)
+print("=" * 60)
+for city in citis:
+    print(city)
+print("=" * 60)
+```
