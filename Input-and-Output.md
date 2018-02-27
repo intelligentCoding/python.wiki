@@ -129,3 +129,34 @@ print("=" *100)
 fruit1.close()
 
 ```
+# Updating Shelves
+```python
+import shelve
+# Updating with shelve
+
+blt = ["bacon", "lettuce", "tamato", "bread"]
+beans_on_toast = ["beans", "bread"]
+scrambled_eggs = ["eggs", "butter", "milk"]
+soup = ["tin of soup"]
+pasta = ["pasta", "cheese"]
+
+with shelve.open('recipes') as recipes:
+    recipes["blt"] = blt
+    recipes["Beans on Toast"] = beans_on_toast
+    recipes["scrambled eggs"] = scrambled_eggs
+    recipes["pasta"] = pasta
+for snack in recipes:
+    print(snack, recipes[snack])
+# To oupdate the shelves we need to creat the list with update and then transfer that to the shelves.
+
+temp_list = recipes["blt"]
+temp_list.append("butter")
+recipes["blt"] = temp_list
+
+temp_list = recipes["past"]
+temp_list.append("tomato")
+recipes["pasta"] = temp_list
+
+for snak in recipes:
+    print(snak, recipes[snak])
+```
