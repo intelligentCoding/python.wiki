@@ -55,3 +55,30 @@ for city in citis:
     print(city)
 print("=" * 60)
 ```
+
+# Shelving
+```python
+import shelve
+
+with shelve.open("bike") as bike:
+    bike["make"] = "Honda"
+    bike["model"] = "250 Dream"
+    bike["colour"] = "read"
+    bike["engine_size"] = 250
+
+    print(bike["engine_size"])
+    print(bike["colour"])
+    print("-" *40)
+
+    # Now lets work on gettting the values from database
+    for key in bike:
+        print(key)
+        # We can also delete certain keys
+    print("-" *40)
+
+    del bike["engine_size"]
+    for key in bike:
+        print(key)
+print("-" *40)
+
+```
