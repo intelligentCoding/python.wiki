@@ -82,3 +82,50 @@ with shelve.open("bike") as bike:
 print("-" *40)
 
 ```
+# Manipulating data with shelving
+```python
+import shelve
+with shelve.open('ShelfTest') as fruit:
+    fruit['Orange'] = "A sweet, orange, citrust fruit"
+    fruit['Lemon'] = "A sour, yellow citrus fruit"
+    fruit['Apple'] = "Good for making cider"
+    fruit['Grape'] = "A small, sweet fuit growing in bunces"
+    fruit['Lime'] = "Sour, green citrus fruit"
+
+    print(fruit["Lemon"])
+    print(fruit["Grape"])
+
+
+print("=" *40)
+# by using with the file closes automatically. If we want to change that we need to do this
+fruit1 = shelve.open('ShelveTest2')
+fruit1['Orange'] = "A sweet, orange, citrust fruit"
+fruit1['Lemon'] = "A sour, yellow citrus fruit"
+fruit1['Apple'] = "Good for making cider"
+fruit1['Grape'] = "A small, sweet fuit growing in bunces"
+fruit1['Lime'] = "Sour, green citrus fruit"
+
+print(fruit1["Lemon"])
+print(fruit1["Grape"])
+# we can change the value in the database as well
+for snack in fruit1:
+    print(snack + ": " + fruit1[snack])
+print("=" *40)
+# Lets work on how to get users inpupt to show data from database
+while True:
+    dict_key = input("Please enter a fruit: ")
+    if dict_key == "quit":
+        break
+    if dict_key in fruit1:
+        description  = fruit1.get(dict_key)
+        print(description)
+    else:
+        print("We don't have this fruit")
+# The data we input into the files is not sorted but we can sort it while we output it
+print("=====================Now we will sort the data=======================")
+print("=" *100)
+
+# We must close the file, it's our responsibility'
+fruit1.close()
+
+```
