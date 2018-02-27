@@ -31,7 +31,8 @@ print("Ended at " + time.strftime("%X", time.localtime(end_time)))
 
 print("Your reaction time was {} second".format(end_time- start_time))
 
-
-
+```
+# Timezone
+```python
 
 ```
